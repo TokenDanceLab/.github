@@ -2,6 +2,8 @@
 
 # TokenDance Lab
 
+[![TokenDance Status](https://status.tokendancelab.com/badge.svg)](https://status.tokendancelab.com/)
+
 **构建 AI 时代的基础设施 · Building infrastructure for the AI era.**
 
 让词元跳动，让想法成真。Tokens in motion. Ideas brought to life.
@@ -31,12 +33,12 @@
 | Public repository | Scope / 范围 |
 |---|---|
 | [tokendance-code](https://github.com/TokenDanceLab/tokendance-code) | Experimental Rust CLI and libraries / 实验性 Rust CLI 与库模块 |
-| [tokendance-chat-source](https://github.com/TokenDanceLab/tokendance-chat-source) | Corresponding Source snapshots for identified Chat releases / 指定 Chat 版本的对应源码快照 |
+| [AgentHub](https://github.com/TokenDanceLab/AgentHub) | Archived multi-agent collaboration source / 封存的多 Agent 协作源码 |
 
 Code 当前默认 CLI 使用模拟 Provider，真实模型接线仍在开发。Account 公开 OIDC 契约与接入示例，服务实现保持私有。公开网站、公开协议和公开源码是三种不同的开放范围；各产品的能力与边界以对应文档为准。
 
 ## Services · 服务入口
 
-[Cloud · 服务导航](https://cloud.tokendancelab.com) · [Rankings · 模型用量排行](https://api.tokendancelab.com/rankings) · [Status · 服务状态](https://status.tokendancelab.com) · [Account developer docs](https://account.tokendancelab.com/developers)
+[Cloud · 服务导航](https://cloud.tokendancelab.com) · [Rankings · 模型用量排行](https://api.tokendancelab.com/rankings) · [Status · 服务状态](https://status.tokendancelab.com)（[Atom](https://status.tokendancelab.com/feed.atom)）· [Account developer docs](https://account.tokendancelab.com/developers)
 
 [tokendancelab.com](https://tokendancelab.com) · [中文官网](https://tokendancelab.com/zh/)
