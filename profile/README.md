@@ -16,6 +16,20 @@ Start with a local repository. Give an agent a task and review the diff before a
 
 [中文指南](https://hub.tokendancelab.com/zh/docs/) · [Getting started](https://hub.tokendancelab.com/docs/) · [Source](https://github.com/TokenDanceLab/AgentHub) · [Contributing](https://github.com/TokenDanceLab/AgentHub/blob/master/CONTRIBUTING.md)
 
+## [TokenDance Agent SDK](https://github.com/TokenDanceLab/agent-sdk-go) · Go 开发工具
+
+在 Go 应用里让智能体中途改变计划。用下面的示例试一次。草稿保存后，应用发来「先别发布」，智能体跳过发布，接着写摘要。
+
+Build agents in Go that can change course between tool calls. In this example, a new instruction arrives after the draft is saved. The agent skips publishing and writes a summary.
+
+```sh
+go run github.com/TokenDanceLab/agent-sdk-go/examples/steer@v0.1.0
+```
+
+Go 1.27.5+ · 无需 API 密钥 · No API key required
+
+[中文示例](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/README.zh-CN.md) · [Quick start](https://github.com/TokenDanceLab/agent-sdk-go#readme) · [Go reference](https://pkg.go.dev/github.com/TokenDanceLab/agent-sdk-go) · [Releases](https://github.com/TokenDanceLab/agent-sdk-go/releases)
+
 ## TokenDance 服务 · Hosted services
 
 Chat 和 Account 为闭源服务。[开发文档](https://tokendancelab.com/zh/docs/)介绍公开接口。

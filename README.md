@@ -1,23 +1,16 @@
-# TokenDanceLab organization files
+# TokenDance Lab on GitHub
 
-This repository publishes the shared GitHub community files for the
-TokenDanceLab organization. Product code, documentation, release policy, and
-build instructions remain in the repository that owns them.
+[Explore our projects](profile/README.md) to find an open-source repository, try a Go example or open a hosted service.
 
-## Contents
+This repository supplies the [organization profile](https://github.com/TokenDanceLab) and community files for TokenDanceLab projects.
 
-- `profile/README.md` — organization profile
-- `ISSUE_TEMPLATE/` and `PULL_REQUEST_TEMPLATE.md` — shared contribution prompts
-- `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, and `SECURITY.md` — community and security guidance
+## Find the right place
 
-## Repository ownership
+- **Contribute to a product.** Follow its README for setup, tests and release notes. See [Contributing](CONTRIBUTING.md) for the shared workflow.
+- **Report a security issue.** Follow the private reporting instructions in [Security](SECURITY.md).
+- **Report a conduct concern.** Use the contact in the [Code of Conduct](CODE_OF_CONDUCT.md).
+- **Improve shared templates.** Check the [issue forms](ISSUE_TEMPLATE/) and [pull request template](PULL_REQUEST_TEMPLATE.md). Individual repositories can supply their own templates.
 
-Each repository owns its own test, build, release, and support policy. This
-repository does not provide a shared runtime, deployment workflow, or version
-promise for every TokenDance project.
+## Update the organization profile
 
-Start with the [TokenDance Lab profile](profile/README.md) to find current
-products, public documentation, source, and service links.
-
-Security reports should follow [SECURITY.md](SECURITY.md). Do not include
-credentials, private account data, or infrastructure details in a public issue.
+Edit [the profile README](profile/README.md). Preview the rendered Markdown, follow the English and Chinese links, and try any command against the public release in a clean environment. Check that the result matches the description before publishing.
