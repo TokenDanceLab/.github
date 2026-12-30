@@ -16,7 +16,7 @@ Examples of behavior that contributes to a positive environment:
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at [INSERT CONTACT METHOD].
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement by email at [contact@tokendancelab.com](mailto:contact@tokendancelab.com). Please keep reports out of public issues and remove credentials and unrelated personal information.
 
 ## Attribution
 

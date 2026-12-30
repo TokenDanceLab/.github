@@ -4,24 +4,30 @@
 
 让词元跳动，让想法成真。Tokens in motion. Ideas brought to life.
 
-[网站](https://tokendancelab.com/zh/) · [Website](https://tokendancelab.com/) · [Service status](https://status.tokendancelab.com/) · [Atom](https://status.tokendancelab.com/feed.atom)
+我们开发个人 AI 助理和开源编程工具。欢迎从 [AgentHub](https://hub.tokendancelab.com/zh/) 开始参与开源协作。
 
-## AgentHub · 开源协作
+We build a personal AI assistant and open-source tools for developers. Explore [AgentHub](https://hub.tokendancelab.com/) to get involved.
 
-在同一个项目里和队友、AI 智能体一起讨论任务、审查改动、确认操作。[AgentHub](https://github.com/TokenDanceLab/AgentHub) 支持自托管。欢迎提交问题、改进文档或参与开发。
+## [AgentHub](https://github.com/TokenDanceLab/AgentHub) · 开源工作台
 
-Work with people and AI agents in one project. Discuss tasks, review changes, and approve actions in a shared conversation. You can host AgentHub yourself. [Start with the repository](https://github.com/TokenDanceLab/AgentHub) or [read the contribution guide](https://github.com/TokenDanceLab/AgentHub/blob/master/CONTRIBUTING.md).
+从本地仓库开始，交给智能体一个任务，检查差异再决定是否接受。团队可以自托管 Hub，共享会话和审批记录。
 
-## Products · 产品
+Start with a local repository. Give an agent a task and review the diff before accepting changes. Teams can host their own Hub for shared conversations and approvals.
 
-| Product | 用途 | What you can do |
-|---|---|---|
-| [TokenDance Chat](https://chat.tokendancelab.com) | 与个人助理对话，参与公共讨论 | Talk with your personal assistant or join a public room. |
-| [TokenDance Account](https://account.tokendancelab.com) | 管理登录方式、安全设置与应用授权 | Manage sign-in methods, security and connected apps. |
-| [TokenDance Gateway](https://api.tokendancelab.com) | 管理模型 API 密钥、额度和用量 | Manage API keys, quotas and model usage. |
+[中文指南](https://hub.tokendancelab.com/zh/docs/) · [Getting started](https://hub.tokendancelab.com/docs/) · [Source](https://github.com/TokenDanceLab/AgentHub) · [Contributing](https://github.com/TokenDanceLab/AgentHub/blob/master/CONTRIBUTING.md)
 
-[账号接入指南](https://account.tokendancelab.com/zh/developers) · [Account integration](https://account.tokendancelab.com/developers) · [Model rankings](https://api.tokendancelab.com/rankings)
+## TokenDance 服务 · Hosted services
 
-Chat 与 Account 的实现保持私有。旧版 [TokenDance Code](https://github.com/TokenDanceLab/tokendance-code) 开发预览已停止维护，保留源码供查阅。
+Chat 和 Account 为闭源服务。[开发文档](https://tokendancelab.com/zh/docs/)介绍公开接口。
 
-Chat and Account are closed source. The TokenDance Code preview is discontinued. Its Rust sources remain available for reference.
+Chat and Account are closed source. Our [developer guides](https://tokendancelab.com/docs/) cover the public interfaces.
+
+| 服务 · Service | 用途 | What you can do |
+| --- | --- | --- |
+| [TokenDance Chat](https://chat.tokendancelab.com/) | 与个人助理一起读资料、写初稿，在原对话中继续修改。 | Turn notes into a draft and pick up where you left off. |
+| [TokenDance Gateway](https://api.tokendancelab.com/) | 创建模型 API 密钥，查看额度和用量。 | Create a model API key and track quota and usage. |
+| [TokenDance Account](https://account.tokendancelab.com/) | 管理登录方式、会话与应用授权。 | Manage sign-in methods, sessions and connected apps. |
+
+[产品目录](https://tokendancelab.com/zh/products/) · [Products](https://tokendancelab.com/products/) · [账号接入](https://account.tokendancelab.com/zh/developers) · [Account integration](https://account.tokendancelab.com/developers) · [Model rankings](https://api.tokendancelab.com/rankings)
+
+[服务状态 · Status](https://status.tokendancelab.com/) · [Atom](https://status.tokendancelab.com/feed.atom) · [报告安全问题 · Security](https://github.com/TokenDanceLab/.github/blob/main/SECURITY.md) · [社区行为准则 · Code of conduct](https://github.com/TokenDanceLab/.github/blob/main/CODE_OF_CONDUCT.md)
