@@ -24,14 +24,7 @@ Build agents in Go that use your application’s tools. Connect a model to your 
 
 [中文入门](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/README.zh-CN.md) · [Quick start](https://github.com/TokenDanceLab/agent-sdk-go#readme) · [Go reference](https://pkg.go.dev/github.com/TokenDanceLab/agent-sdk-go) · [Releases](https://github.com/TokenDanceLab/agent-sdk-go/releases)
 
-<details>
-<summary>在本地试运行 · Try a tool call with Go 1.27.5+ (no API key)</summary>
-
-```sh
-go run github.com/TokenDanceLab/agent-sdk-go/examples/steer@v0.1.0
-```
-
-</details>
+[观看终端演示](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/README.zh-CN.md#在终端里读代码) · [Watch the terminal demo](https://github.com/TokenDanceLab/agent-sdk-go#explore-go-code-in-the-terminal)
 
 ## TokenDance 服务 · Hosted services
 
