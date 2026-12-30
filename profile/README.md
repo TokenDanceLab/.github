@@ -1,32 +1,44 @@
-<img src="https://raw.githubusercontent.com/TokenDanceLab/.github/main/profile/assets/tokendance-mark.svg" width="56" height="56" alt="TokenDance">
+[![Tokens in motion, ideas brought to life.](assets/tokendance.png)](https://tokendancelab.com/)
 
-# TokenDance Lab
+**Building infrastructure for the AI era.**
 
-让词元跳动，让想法成真。Tokens in motion. Ideas brought to life.
+## Open source
 
-和 AI 一起写代码，或把智能体接入自己的应用。这里有两个开源项目可以上手。
+[AgentHub](https://github.com/TokenDanceLab/agenthub) — Work with coding agents in a shared conversation. Review diffs and approve changes where you discuss them.
 
-Explore our open-source tools for working with coding agents and building agents into your own apps.
+[TokenDance Agent SDK for Go](https://github.com/TokenDanceLab/agent-sdk-go) — Register a Go function as a tool. The SDK derives its schema and checks the arguments.
 
-## [AgentHub](https://github.com/TokenDanceLab/agenthub) · 开源工作台
+## Research
 
-在自己的仓库里给编程智能体分配任务，边聊边审阅它改过的代码。团队可以自托管 Hub，共享会话和审批记录。
+[Qwen4-HyperAlignment](https://github.com/TokenDanceLab/Qwen4-HyperAlignment) — How does a LoRA change the way a model writes? In our Qwen4-35B-A3B tests, the adapter shortened replies while a system prompt made them longer. We measured style, not safety.
 
-Give a coding agent a task in your repository and review the diff in the same conversation. Host a Hub to share conversations and approvals with your team.
+[Evaluation](https://github.com/TokenDanceLab/Qwen4-HyperAlignment/blob/main/MODEL_CARD.md) · [Hugging Face](https://huggingface.co/TokenDanceLab/Qwen4-HyperAlignment) · [ModelScope](https://www.modelscope.cn/models/TokenDanceLab/Qwen4-HyperAlignment)
+
+---
+
+[Website](https://tokendancelab.com/) · [Chat](https://chat.tokendancelab.com/) · [Gateway](https://api.tokendancelab.com/) · [Docs](https://tokendancelab.com/docs/) · [Status](https://status.tokendancelab.com/)
+
+<details>
+<summary>中文介绍 · Quick starts</summary>
+
+让词元跳动，让想法成真。
+
+**[AgentHub](https://github.com/TokenDanceLab/agenthub)** 把团队、编程智能体和代码变更放进同一段对话，方便一起审阅和审批。
 
 [项目主页](https://hub.tokendancelab.com/zh/) · [Website](https://hub.tokendancelab.com/) · [中文指南](https://hub.tokendancelab.com/zh/docs/) · [Getting started](https://hub.tokendancelab.com/docs/) · [Source](https://github.com/TokenDanceLab/agenthub) · [Contributing](https://github.com/TokenDanceLab/agenthub/blob/master/CONTRIBUTING.md)
 
-## [TokenDance Agent SDK](https://github.com/TokenDanceLab/agent-sdk-go) · Go 开发工具
-
-用 Go 开发能调用工具的智能体。接入模型和已有的 Go 函数，就能让助手查库存、读订单，或完成你允许的其他操作。
-
-Build agents in Go that use your application’s tools. Connect a model to your Go functions and let it check stock, look up an order or take another action you allow.
+**[TokenDance Agent SDK](https://github.com/TokenDanceLab/agent-sdk-go)** 让智能体调用已有的 Go 函数。SDK 会生成参数定义并校验输入。
 
 [中文入门](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/README.zh-CN.md) · [Quick start](https://github.com/TokenDanceLab/agent-sdk-go#readme) · [Go reference](https://pkg.go.dev/github.com/TokenDanceLab/agent-sdk-go) · [Releases](https://github.com/TokenDanceLab/agent-sdk-go/releases)
 
 [观看终端演示](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/README.zh-CN.md#在终端里读代码) · [Watch the terminal demo](https://github.com/TokenDanceLab/agent-sdk-go#explore-go-code-in-the-terminal)
 
-## TokenDance 服务 · Hosted services
+**[Qwen4-HyperAlignment](https://github.com/TokenDanceLab/Qwen4-HyperAlignment)** 对比了微调与系统提示词对回答风格的影响。实验没有证明模型变得更安全。
+
+</details>
+
+<details>
+<summary>服务与社区 · Services & community</summary>
 
 [开发者指南](https://tokendancelab.com/zh/docs/) · [Developer guides](https://tokendancelab.com/docs/)
 
@@ -39,3 +51,5 @@ Build agents in Go that use your application’s tools. Connect a model to your 
 [产品目录](https://tokendancelab.com/zh/products/) · [Products](https://tokendancelab.com/products/) · [账号接入](https://account.tokendancelab.com/zh/developers) · [Account integration](https://account.tokendancelab.com/developers) · [Model rankings](https://api.tokendancelab.com/rankings)
 
 [服务状态 · Status](https://status.tokendancelab.com/) · [Atom](https://status.tokendancelab.com/feed.atom) · [报告安全问题 · Security](https://github.com/TokenDanceLab/.github/blob/main/SECURITY.md) · [社区行为准则 · Code of conduct](https://github.com/TokenDanceLab/.github/blob/main/CODE_OF_CONDUCT.md)
+
+</details>
