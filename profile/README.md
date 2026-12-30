@@ -8,13 +8,13 @@
 
 We build a personal AI assistant and open-source tools for developers. Explore [AgentHub](https://hub.tokendancelab.com/) to get involved.
 
-## [AgentHub](https://github.com/TokenDanceLab/AgentHub) · 开源工作台
+## [AgentHub](https://github.com/TokenDanceLab/agenthub) · 开源工作台
 
 从本地仓库开始，交给智能体一个任务，检查差异再决定是否接受。团队可以自托管 Hub，共享会话和审批记录。
 
 Start with a local repository. Give an agent a task and review the diff before accepting changes. Teams can host their own Hub for shared conversations and approvals.
 
-[中文指南](https://hub.tokendancelab.com/zh/docs/) · [Getting started](https://hub.tokendancelab.com/docs/) · [Source](https://github.com/TokenDanceLab/AgentHub) · [Contributing](https://github.com/TokenDanceLab/AgentHub/blob/master/CONTRIBUTING.md)
+[中文指南](https://hub.tokendancelab.com/zh/docs/) · [Getting started](https://hub.tokendancelab.com/docs/) · [Source](https://github.com/TokenDanceLab/agenthub) · [Contributing](https://github.com/TokenDanceLab/agenthub/blob/master/CONTRIBUTING.md)
 
 ## [TokenDance Agent SDK](https://github.com/TokenDanceLab/agent-sdk-go) · Go 开发工具
 
