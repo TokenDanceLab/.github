@@ -1,8 +1,6 @@
 # Contributing to TokenDance
 
-Thanks for your interest in TokenDance. The organization publishes a mix of
-public projects, documentation, protocol contracts, and corresponding source.
-Contribution scope and support differ by repository.
+Start in the repository you want to improve. Its `README.md` explains how to run the project and where to find the tests. If you’re unsure where a change belongs, describe what you tried and where you got stuck.
 
 ## Code of Conduct
 
@@ -10,18 +8,13 @@ All contributors must follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## How to Contribute
 
-1. Read the target repository's `README.md`, contribution notes, and issue tracker.
-2. Confirm that the change belongs to that repository and is within its current scope.
-3. Create a focused branch and keep the change reviewable.
-4. Run the repository's documented checks and update public documentation when behavior changes.
-5. Submit a pull request using that repository's template.
+1. Check for an existing issue or pull request. For a larger change, discuss the use case with the maintainers before you start.
+2. Work on one change at a time. Include a test for the behavior you changed and update any examples that rely on it.
+3. Run the project's checks and note the result.
 
-## Pull Request Guidelines
+## Opening a pull request
 
-- One PR = one logical change
-- Link related issues (`closes #123`)
-- Update docs if you change public APIs
-- Keep diffs reviewable — split large changes into multiple PRs
+Explain how to try the change and what you verified. Include a screenshot for visible changes. If the pull request resolves an issue, link it with a phrase such as `closes #123`.
 
 ## Questions?
 

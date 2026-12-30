@@ -18,15 +18,8 @@ cookies, or personal data unless the maintainer requests a secure transfer.
 
 ## Supported Versions
 
-Support differs by repository. Check the affected project's README, releases,
-and security policy before assuming that a branch or version is maintained.
-Development previews and corresponding-source snapshots may not have a stable
-release support window.
+Check the project's releases and security policy for supported versions. For a development build, include the commit you tested.
 
 ## Scope
 
-Security reports are welcome for public repositories and public TokenDance
-service surfaces. A public website, protocol contract, or corresponding-source
-snapshot does not imply that every backend component is open source; report the
-observable issue and affected public surface without attempting to access
-private systems.
+You can report issues in our public repositories and hosted services. Include the affected page or endpoint and what you observed. Use only accounts and data you have permission to test.

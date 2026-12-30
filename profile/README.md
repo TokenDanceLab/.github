@@ -4,37 +4,38 @@
 
 让词元跳动，让想法成真。Tokens in motion. Ideas brought to life.
 
-我们开发个人 AI 助理和开源编程工具。欢迎从 [AgentHub](https://hub.tokendancelab.com/zh/) 开始参与开源协作。
+和 AI 一起写代码，或把智能体接入自己的应用。这里有两个开源项目可以上手。
 
-We build a personal AI assistant and open-source tools for developers. Explore [AgentHub](https://hub.tokendancelab.com/) to get involved.
+Explore our open-source tools for working with coding agents and building agents into your own apps.
 
 ## [AgentHub](https://github.com/TokenDanceLab/agenthub) · 开源工作台
 
-从本地仓库开始，交给智能体一个任务，检查差异再决定是否接受。团队可以自托管 Hub，共享会话和审批记录。
+在自己的仓库里给编程智能体分配任务，边聊边审阅它改过的代码。团队可以自托管 Hub，共享会话和审批记录。
 
-Start with a local repository. Give an agent a task and review the diff before accepting changes. Teams can host their own Hub for shared conversations and approvals.
+Give a coding agent a task in your repository and review the diff in the same conversation. Host a Hub to share conversations and approvals with your team.
 
-[中文指南](https://hub.tokendancelab.com/zh/docs/) · [Getting started](https://hub.tokendancelab.com/docs/) · [Source](https://github.com/TokenDanceLab/agenthub) · [Contributing](https://github.com/TokenDanceLab/agenthub/blob/master/CONTRIBUTING.md)
+[项目主页](https://hub.tokendancelab.com/zh/) · [Website](https://hub.tokendancelab.com/) · [中文指南](https://hub.tokendancelab.com/zh/docs/) · [Getting started](https://hub.tokendancelab.com/docs/) · [Source](https://github.com/TokenDanceLab/agenthub) · [Contributing](https://github.com/TokenDanceLab/agenthub/blob/master/CONTRIBUTING.md)
 
 ## [TokenDance Agent SDK](https://github.com/TokenDanceLab/agent-sdk-go) · Go 开发工具
 
-在 Go 应用里让智能体中途改变计划。用下面的示例试一次。草稿保存后，应用发来「先别发布」，智能体跳过发布，接着写摘要。
+用 Go 开发能调用工具的智能体。接入模型和已有的 Go 函数，就能让助手查库存、读订单，或完成你允许的其他操作。
 
-Build agents in Go that can change course between tool calls. In this example, a new instruction arrives after the draft is saved. The agent skips publishing and writes a summary.
+Build agents in Go that use your application’s tools. Connect a model to your Go functions and let it check stock, look up an order or take another action you allow.
+
+[中文入门](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/README.zh-CN.md) · [Quick start](https://github.com/TokenDanceLab/agent-sdk-go#readme) · [Go reference](https://pkg.go.dev/github.com/TokenDanceLab/agent-sdk-go) · [Releases](https://github.com/TokenDanceLab/agent-sdk-go/releases)
+
+<details>
+<summary>在本地试运行 · Try a tool call with Go 1.27.5+ (no API key)</summary>
 
 ```sh
 go run github.com/TokenDanceLab/agent-sdk-go/examples/steer@v0.1.0
 ```
 
-Go 1.27.5+ · 无需 API 密钥 · No API key required
-
-[中文示例](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/README.zh-CN.md) · [Quick start](https://github.com/TokenDanceLab/agent-sdk-go#readme) · [Go reference](https://pkg.go.dev/github.com/TokenDanceLab/agent-sdk-go) · [Releases](https://github.com/TokenDanceLab/agent-sdk-go/releases)
+</details>
 
 ## TokenDance 服务 · Hosted services
 
-Chat 和 Account 为闭源服务。[开发文档](https://tokendancelab.com/zh/docs/)介绍公开接口。
-
-Chat and Account are closed source. Our [developer guides](https://tokendancelab.com/docs/) cover the public interfaces.
+[开发者指南](https://tokendancelab.com/zh/docs/) · [Developer guides](https://tokendancelab.com/docs/)
 
 | 服务 · Service | 用途 | What you can do |
 | --- | --- | --- |

@@ -1,27 +1,19 @@
-## Description
+## What changed?
 
-<!-- What does this PR do? -->
+<!-- Explain the problem and how your change helps. -->
 
-## Type
+## Related issues
 
-- [ ] Bug fix
-- [ ] Feature
-- [ ] Docs update
-- [ ] Refactor
-- [ ] Performance
-- [ ] CI/CD
+<!-- Link the issue if there is one. -->
 
-## Checklist
+## How to try it
 
-- [ ] Tests added/updated
-- [ ] Docs updated (if needed)
-- [ ] Self-reviewed
-- [ ] No breaking changes (or documented if any)
-
-## Related Issues
-
-<!-- Link related issues: closes #123 -->
+<!-- Include the steps you tested and the result. -->
 
 ## Screenshots
 
-<!-- If applicable -->
+<!-- For a visible change, show a screenshot or short recording. -->
+
+## Compatibility
+
+<!-- If users need to update code or configuration, describe the steps. Otherwise remove this section. -->

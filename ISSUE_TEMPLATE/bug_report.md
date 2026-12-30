@@ -6,31 +6,24 @@ labels: bug
 assignees: ""
 ---
 
-## Description
+## What went wrong?
 
-<!-- A clear description of what the bug is -->
+<!-- For security issues, please use the private reporting process in SECURITY.md. -->
 
-## Steps to Reproduce
+## How can we reproduce it?
 
-1.
-2.
-3.
+<!-- Share the shortest sequence of steps or a small example. -->
 
-## Expected Behavior
+## Expected result
 
-<!-- What you expected to happen -->
+## Actual result
 
-## Actual Behavior
-
-<!-- What actually happened -->
+<!-- Include the exact error message if you have one. -->
 
 ## Environment
 
-- **Project & Version**: [e.g., AgentHub v0.5.0]
-- **OS**: [e.g., Windows 11, Ubuntu 24.04]
-- **Go/Node Version**: [e.g., Go 1.23, Node 22]
-- **Docker Version**: [if applicable]
+<!-- Include the project version or commit, OS and any relevant browser or runtime version. -->
 
-## Additional Context
+## Logs or screenshots
 
-<!-- Logs, screenshots, or any other relevant information -->
+<!-- Optional. Remove secrets, session cookies and personal data before posting. -->

@@ -6,29 +6,22 @@ labels: enhancement
 assignees: ""
 ---
 
-## Problem
+## What are you trying to do?
 
-<!-- What problem does this feature solve? -->
+<!-- A short example helps. -->
 
-## Proposed Solution
+## Where do you get stuck?
 
-<!-- Describe the feature you'd like to see -->
+<!-- Include the page or command. Name other projects if they are involved. -->
 
-## Alternatives Considered
+## What would help?
 
-<!-- Any alternative solutions you've thought about -->
+<!-- Describe the outcome you want. -->
 
-## Project
+## Workarounds
 
-<!-- Which TokenDance project does this apply to? -->
-- [ ] AgentHub
-- [ ] Gateway
-- [ ] TokenDance ID
-- [ ] TokenDanceCode
-- [ ] TokenDance Chat
-- [ ] metapi-go
-- [ ] tokendance-site
+<!-- Optional. What do you do today? -->
 
-## Additional Context
+## Examples
 
-<!-- Any other context, mockups, or examples -->
+<!-- Optional. A sketch or a link to a similar feature is welcome. -->
