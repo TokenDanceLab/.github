@@ -4,7 +4,7 @@
 
 ## Open source
 
-[AgentHub](https://github.com/TokenDanceLab/agenthub) — Run coding agents in parallel on your machine. Review each diff, run tests and save the changes to a new Git branch. [Explore AgentHub](https://hub.tokendancelab.com/).
+[AgentHub](https://github.com/TokenDanceLab/agenthub) — Open-source Agentic Development Environment (ADE). Bring any harness, run autonomous coding agents in parallel Git worktrees, and ship clean branches. [Explore AgentHub](https://hub.tokendancelab.com/).
 
 [TokenDance Agent SDK for Go](https://github.com/TokenDanceLab/agent-sdk-go) — Register a Go function as a tool. The SDK derives its schema and checks the arguments.
 
@@ -23,7 +23,7 @@
 
 让词元跳动，让想法成真。
 
-**[AgentHub](https://github.com/TokenDanceLab/agenthub)** 让多个编程智能体在本机并行工作。逐个文件审阅差异，运行测试，再把选中的改动提交到新分支。
+**[AgentHub](https://github.com/TokenDanceLab/agenthub)** 是开源智能体开发工作台（ADE）。自由接入任意 Harness，让多个自主智能体在独立 Git 工作树中并行开发、自检并交付分支。
 
 [项目主页](https://hub.tokendancelab.com/zh/) · [Website](https://hub.tokendancelab.com/) · [中文指南](https://hub.tokendancelab.com/zh/docs/) · [Getting started](https://hub.tokendancelab.com/docs/) · [Source](https://github.com/TokenDanceLab/agenthub) · [Contributing](https://github.com/TokenDanceLab/agenthub/blob/master/CONTRIBUTING.md)
 
