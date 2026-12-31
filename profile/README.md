@@ -4,7 +4,7 @@
 
 ## Open source
 
-[AgentHub](https://github.com/TokenDanceLab/agenthub) — Work with coding agents in a shared conversation. Review diffs and approve changes where you discuss them.
+[AgentHub](https://github.com/TokenDanceLab/agenthub) — Run coding agents in parallel on your machine. Review each diff, run tests and save the changes to a new Git branch. [Explore AgentHub](https://hub.tokendancelab.com/).
 
 [TokenDance Agent SDK for Go](https://github.com/TokenDanceLab/agent-sdk-go) — Register a Go function as a tool. The SDK derives its schema and checks the arguments.
 
@@ -23,15 +23,15 @@
 
 让词元跳动，让想法成真。
 
-**[AgentHub](https://github.com/TokenDanceLab/agenthub)** 把团队、编程智能体和代码变更放进同一段对话，方便一起审阅和审批。
+**[AgentHub](https://github.com/TokenDanceLab/agenthub)** 让多个编程智能体在本机并行工作。逐个文件审阅差异，运行测试，再把选中的改动提交到新分支。
 
 [项目主页](https://hub.tokendancelab.com/zh/) · [Website](https://hub.tokendancelab.com/) · [中文指南](https://hub.tokendancelab.com/zh/docs/) · [Getting started](https://hub.tokendancelab.com/docs/) · [Source](https://github.com/TokenDanceLab/agenthub) · [Contributing](https://github.com/TokenDanceLab/agenthub/blob/master/CONTRIBUTING.md)
 
 **[TokenDance Agent SDK](https://github.com/TokenDanceLab/agent-sdk-go)** 让智能体调用已有的 Go 函数。SDK 会生成参数定义并校验输入。
 
-[中文入门](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/README.zh-CN.md) · [Quick start](https://github.com/TokenDanceLab/agent-sdk-go#readme) · [Go reference](https://pkg.go.dev/github.com/TokenDanceLab/agent-sdk-go) · [Releases](https://github.com/TokenDanceLab/agent-sdk-go/releases)
+[中文入门](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/docs/quickstart.zh-CN.md) · [Quick start](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/docs/quickstart.md) · [Go reference](https://pkg.go.dev/github.com/TokenDanceLab/agent-sdk-go) · [Releases](https://github.com/TokenDanceLab/agent-sdk-go/releases) · [Contributing](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/CONTRIBUTING.md)
 
-[观看终端演示](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/README.zh-CN.md#在终端里读代码) · [Watch the terminal demo](https://github.com/TokenDanceLab/agent-sdk-go#explore-go-code-in-the-terminal)
+[观看终端演示](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/docs/quickstart.zh-CN.md#在终端里读代码) · [Watch the terminal demo](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/docs/quickstart.md#explore-go-code-in-the-terminal)
 
 **[Qwen4-HyperAlignment](https://github.com/TokenDanceLab/Qwen4-HyperAlignment)** 对比了微调与系统提示词对回答风格的影响。实验没有证明模型变得更安全。
 
@@ -50,6 +50,6 @@
 
 [产品目录](https://tokendancelab.com/zh/products/) · [Products](https://tokendancelab.com/products/) · [账号接入](https://account.tokendancelab.com/zh/developers) · [Account integration](https://account.tokendancelab.com/developers) · [Model rankings](https://api.tokendancelab.com/rankings)
 
-[服务状态 · Status](https://status.tokendancelab.com/) · [Atom](https://status.tokendancelab.com/feed.atom) · [报告安全问题 · Security](https://github.com/TokenDanceLab/.github/blob/main/SECURITY.md) · [社区行为准则 · Code of conduct](https://github.com/TokenDanceLab/.github/blob/main/CODE_OF_CONDUCT.md)
+[服务状态 · Status](https://status.tokendancelab.com/) · [Atom](https://status.tokendancelab.com/feed.atom) · [参与贡献 · Contributing](https://github.com/TokenDanceLab/.github/blob/main/CONTRIBUTING.md) · [报告安全问题 · Security](https://github.com/TokenDanceLab/.github/blob/main/SECURITY.md) · [社区行为准则 · Code of conduct](https://github.com/TokenDanceLab/.github/blob/main/CODE_OF_CONDUCT.md)
 
 </details>

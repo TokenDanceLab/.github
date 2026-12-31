@@ -2,13 +2,13 @@
 
 <!-- Explain the problem and how your change helps. -->
 
-## Related issues
+## Related issues and design references
 
-<!-- Link the issue if there is one. -->
+<!-- Link related issues, design proposals and the current reference affected by the change. -->
 
 ## How to try it
 
-<!-- Include the steps you tested and the result. -->
+<!-- Give a reproducible example, results and relevant gaps. Include a failure case when useful. -->
 
 ## Screenshots
 

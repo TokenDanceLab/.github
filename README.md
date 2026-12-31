@@ -6,10 +6,10 @@ This repository supplies the [organization profile](https://github.com/TokenDanc
 
 ## Find the right place
 
-- **Contribute to a product.** Follow its README for setup, tests and release notes. See [Contributing](CONTRIBUTING.md) for the shared workflow.
+- **Contribute to a product.** Follow the project README to its guides and design references. See [Contributing](CONTRIBUTING.md) for the shared workflow.
 - **Report a security issue.** Follow the private reporting instructions in [Security](SECURITY.md).
 - **Report a conduct concern.** Use the contact in the [Code of Conduct](CODE_OF_CONDUCT.md).
-- **Improve shared templates.** Check the [issue forms](ISSUE_TEMPLATE/) and [pull request template](PULL_REQUEST_TEMPLATE.md). Individual repositories can supply their own templates.
+- **Improve shared templates.** Check the [issue templates](ISSUE_TEMPLATE/) and [pull request template](PULL_REQUEST_TEMPLATE.md). Individual repositories can supply their own templates.
 
 ## Update the organization profile
 
