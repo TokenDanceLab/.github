@@ -4,11 +4,11 @@
 
 ## Open source
 
-[AgentHub](https://github.com/TokenDanceLab/agenthub) — Open-source Agentic Development Environment (ADE). Bring any harness, run autonomous coding agents in parallel Git worktrees, and ship clean branches. [Explore AgentHub](https://hub.tokendancelab.com/).
-
-[TokenDance Code](https://github.com/TokenDanceLab/tokendance-code) — Open-source first-party coding CLI (`tokendance`, `run`, `acp`) built on TokenDance Agent SDK, with isolated repo tools, `SKILL.md`, and stdio MCP support.
-
-[TokenDance Agent SDK for Go](https://github.com/TokenDanceLab/agent-sdk-go) — Register a Go function as a tool. The SDK derives its schema and checks the arguments.
+| Layer | Project | Summary | Docs & contributing |
+| --- | --- | --- | --- |
+| **L2 · Workbench** | [AgentHub](https://github.com/TokenDanceLab/agenthub) | Local-first multi-agent ADE. Bring any harness, run autonomous agents in parallel Git worktrees, and ship clean branches. ([Website](https://hub.tokendancelab.com/)) | [Architecture](https://github.com/TokenDanceLab/agenthub/blob/master/docs/architecture.md) · [Contributing](https://github.com/TokenDanceLab/agenthub/blob/master/CONTRIBUTING.md) |
+| **L1 · Coding CLI** | [TokenDance Code](https://github.com/TokenDanceLab/tokendance-code) | First-party coding CLI (`tokendance`, `run`, `acp`) with `os.Root` workspace tools, `apply_patch`, persistent sessions, `SKILL.md`, and stdio MCP. | [Design](https://github.com/TokenDanceLab/tokendance-code/blob/main/DESIGN.md) · [Contributing](https://github.com/TokenDanceLab/tokendance-code/blob/main/CONTRIBUTING.md) |
+| **L0 · Go Kernel** | [TokenDance Agent SDK](https://github.com/TokenDanceLab/agent-sdk-go) | Pure-Go agent execution kernel with typed Go tools, recoverable errors, durable journals, and OpenAI/Anthropic adapters. | [Design](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/DESIGN.md) · [Contributing](https://github.com/TokenDanceLab/agent-sdk-go/blob/main/CONTRIBUTING.md) |
 
 ## Research
 
