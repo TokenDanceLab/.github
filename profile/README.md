@@ -6,6 +6,8 @@
 
 [AgentHub](https://github.com/TokenDanceLab/agenthub) — Open-source Agentic Development Environment (ADE). Bring any harness, run autonomous coding agents in parallel Git worktrees, and ship clean branches. [Explore AgentHub](https://hub.tokendancelab.com/).
 
+[TokenDance Code](https://github.com/TokenDanceLab/tokendance-code) — Open-source first-party coding CLI (`tokendance`, `run`, `acp`) built on TokenDance Agent SDK, with isolated repo tools, `SKILL.md`, and stdio MCP support.
+
 [TokenDance Agent SDK for Go](https://github.com/TokenDanceLab/agent-sdk-go) — Register a Go function as a tool. The SDK derives its schema and checks the arguments.
 
 ## Research
@@ -26,6 +28,10 @@
 **[AgentHub](https://github.com/TokenDanceLab/agenthub)** 是开源智能体开发工作台（ADE）。自由接入任意 Harness，让多个自主智能体在独立 Git 工作树中并行开发、自检并交付分支。
 
 [项目主页](https://hub.tokendancelab.com/zh/) · [Website](https://hub.tokendancelab.com/) · [中文指南](https://hub.tokendancelab.com/zh/docs/) · [Getting started](https://hub.tokendancelab.com/docs/) · [Source](https://github.com/TokenDanceLab/agenthub) · [Contributing](https://github.com/TokenDanceLab/agenthub/blob/master/CONTRIBUTING.md)
+
+**[TokenDance Code](https://github.com/TokenDanceLab/tokendance-code)** 是基于 Agent SDK 打造的开源第一方编码 CLI（统一命令 `tokendance`，支持交互、`run` 管道与标准 `acp` 服务端），支持 Windows / macOS / Linux。
+
+[中文说明](https://github.com/TokenDanceLab/tokendance-code/blob/main/README.zh-CN.md) · [Architecture](https://github.com/TokenDanceLab/tokendance-code/blob/main/DESIGN.md) · [Contributing](https://github.com/TokenDanceLab/tokendance-code/blob/main/CONTRIBUTING.md)
 
 **[TokenDance Agent SDK](https://github.com/TokenDanceLab/agent-sdk-go)** 让智能体调用已有的 Go 函数。SDK 会生成参数定义并校验输入。
 
